@@ -8,7 +8,7 @@ export default function Navbar({ onReset, currentStep }) {
           <div style={{ background: 'linear-gradient(135deg, #F97316, #EA580C)', borderRadius: 8, width: 28, height: 28, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="2.5" strokeLinecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
           </div>
-          <span className="font-semibold text-[15px] text-gray-900 tracking-tight">PrepGenie</span>
+          <span className="font-semibold text-[15px] text-gray-900 tracking-tight">SkillProbe</span>
           <span style={{ fontSize: 11, fontWeight: 500, background: '#FFF7ED', color: '#EA580C', border: '1px solid #FED7AA', borderRadius: 99, padding: '1px 8px' }}>AI</span>
         </div>
 
